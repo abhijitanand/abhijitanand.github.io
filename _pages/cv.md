@@ -18,24 +18,26 @@ Education
 Work experience
 ======
 * 2024 - Present: Expert Machine Learning Engineer, MBition
-  - Developing strategies to accelerate LLM development
-  - Delivering AI solutions for diverse products and teams in the speech domain
-  - Led the development and release of three conversational AI products to end users
-    
+    - Agentic Data Annotation: Conceived and built a resource-efficient, tiered agentic data annotation framework for scalable LLM training data generation. Designed to reduce annotation costs, turnaround time, and human effort while maintaining data quality and scalability.
+    - Conversational AI: Lead the design and development of LLM-powered conversational AI solutions, taking ideas from research exploration and prototyping through production deployment.
+    - Applied LLM Systems: Explore and apply LLM-based approaches to real-world product and engineering challenges, with emphasis on retrieval, grounding, response quality, and reliability.
+    - AI Research & Engineering: Bridge applied research and production engineering, evaluating emerging AI capabilities and translating them into practical solutions.
+    - Cross-functional AI Enablement: Drive AI adoption across product teams through technical leadership, collaborative experimentation, and knowledge sharing, helping establish scalable AI capabilities across the organization.
+      
 * 2019 - 2020: Data Scientist, FlixBus
   * Duties includes:
-    - Lead demand forecasting team.
-    - Improved price prediction models to maximise revenue across FlixBus network.
-    - Implemented demand forecasting using time-series based models. 
-    - Collaborated with revenue management and pricing teams to refine pricing strategies.
-    - Spearheaded efforts to reduce AWS costs (computational and storage) by 43\%.
+    - Led the demand forecasting team, defining technical strategy and direction for revenue-critical machine learning initiatives.
+    - Enhanced price prediction models to optimize revenue across the FlixBus network.
+    - Designed and deployed time-series forecasting models to support production pricing and demand optimization decisions.
+    - Collaborated with revenue management and pricing leadership to translate predictive insights into actionable pricing strategies.
+    - Spearheaded cloud infrastructure optimization, reducing AWS compute and storage costs by **43%**.
 
 * 2017 - 2019: Engineer, NEW WORK SE
   * Duties included:
-    - Conceived and executed solutions that harness user interest extracted from text, integrating it with user behavior data to address diverse business challenges.
-    - Engineered a statistical model to enhance user insights leveraging location data.
-    - Conducted in-depth analysis of both live and historical data to extract actionable insights.
-    - Played a pivotal role in enhancing the team's proficiency in data science and machine learning methodologies
+    - Designed and deployed ML solutions combining text-derived user-interest signals with behavioral data to address key business challenges.
+    - Developed statistical models leveraging location data to enrich user profiles and improve user insights.
+    - Conducted in-depth analysis of real-time and historical data to uncover patterns and generate actionable business insights.
+    - Played a key role in building and strengthening the team's data science and machine learning capabilities.
 
 * 2015 - 2016: Research Assistant, L3S Research Center
   * Duties included:
