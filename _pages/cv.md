@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Ranking using Language Models, Leibniz University Hannover, 2024 (expected)
+* Ph.D in Improving Re-Ranking using Large Language Models, Leibniz University Hannover, 2026
 * M.S. in Computer Science, Leibniz University Hannover, 2016
 * B.S. in Information Technology, Vellore University, Vellore, India, 2007
 
